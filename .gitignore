@@ -1,0 +1,3 @@
+# Uploads and transcodes stay local.
+/public/videos/
+/private/

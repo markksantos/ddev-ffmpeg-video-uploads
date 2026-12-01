@@ -1,0 +1,4 @@
+web_extra_daemons:
+  - name: transcode-worker
+    command: php bin/transcode-worker.php
+    directory: /var/www/html
